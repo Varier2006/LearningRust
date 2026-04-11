@@ -1,0 +1,4 @@
+# I think these aren't important to VCS
+/*/target/
+.idea
+!.idea/inspectionProfiles
