@@ -1,6 +1,7 @@
 fn main() {
-    let a = "C";
-    if a == "C" {
-        println!("Hello, world!");
-    }
+    let first = String::from("Ferris");
+    let second = String::from("wheel");
+    let together = format!("{} {}",first, second);
+    println!("{} {} {}",first,second,together)
 }
+
